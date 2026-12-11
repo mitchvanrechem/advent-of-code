@@ -1,0 +1,6 @@
+flag provided but not defined: -test.paniconexit0
+Usage of /var/folders/p8/1cc7432j37b90_qvlr_70mkm0000gp/T/go-build2187073274/b001/day_05.test:
+  -debug
+    	Flag to enable logs for debugging
+exit status 2
+FAIL	advent-of-code-2023/day_05	0.341s
